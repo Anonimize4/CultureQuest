@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "ancient",
+      "name": "Ancient Civilizations",
+      "description": "Explore the great civilizations of antiquity",
+      "color": "red",
+      "icon": "🏛️",
+      "image": "/images/ancient-egypt.svg"
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval Periods",
+      "description": "Journey through the Middle Ages",
+      "color": "blue",
+      "icon": "🏰",
+      "image": "/images/medieval-castle.svg"
+    },
+    {
+      "id": "modern",
+      "name": "Modern History",
+      "description": "Discover recent historical events",
+      "color": "green",
+      "icon": "🏙️",
+      "image": "/images/modern-city.svg"
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "description": "Learn about world landmarks and locations",
+      "color": "purple",
+      "icon": "🌍",
+      "image": "/images/world-map.svg"
+    },
+    {
+      "id": "traditions",
+      "name": "Traditions",
+      "description": "Explore cultural customs and celebrations",
+      "color": "orange",
+      "icon": "🎭",
+      "image": "/images/traditions.svg"
+    }
+  ]
+}

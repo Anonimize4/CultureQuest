@@ -1,0 +1,45 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ocean Background -->
+  <rect x="0" y="0" width="200" height="200" fill="#4682B4" opacity="0.3"/>
+  
+  <!-- Continents (Simplified) -->
+  
+  <!-- North America -->
+  <path d="M 20 40 Q 30 35 45 45 L 50 60 Q 45 70 35 75 L 25 65 Q 15 50 20 40" fill="#228B22"/>
+  
+  <!-- South America -->
+  <path d="M 35 80 Q 40 75 45 85 L 48 110 Q 45 125 35 120 L 30 100 Q 28 85 35 80" fill="#32CD32"/>
+  
+  <!-- Europe -->
+  <path d="M 80 45 Q 90 40 95 50 L 90 60 Q 85 55 80 45" fill="#90EE90"/>
+  
+  <!-- Africa -->
+  <path d="M 85 65 Q 95 60 100 70 L 105 100 Q 100 115 90 110 L 85 90 Q 80 75 85 65" fill="#9ACD32"/>
+  
+  <!-- Asia -->
+  <path d="M 105 35 Q 130 30 150 45 L 160 65 Q 150 75 130 70 L 115 55 Q 100 40 105 35" fill="#7CFC00"/>
+  
+  <!-- Australia -->
+  <path d="M 140 120 Q 155 115 165 125 L 160 135 Q 150 130 140 120" fill="#ADFF2F"/>
+  
+  <!-- Grid Lines -->
+  <line x1="0" y1="50" x2="200" y2="50" stroke="#000" stroke-width="0.5" opacity="0.3"/>
+  <line x1="0" y1="100" x2="200" y2="100" stroke="#000" stroke-width="0.5" opacity="0.3"/>
+  <line x1="0" y1="150" x2="200" y2="150" stroke="#000" stroke-width="0.5" opacity="0.3"/>
+  
+  <line x1="50" y1="0" x2="50" y2="200" stroke="#000" stroke-width="0.5" opacity="0.3"/>
+  <line x1="100" y1="0" x2="100" y2="200" stroke="#000" stroke-width="0.5" opacity="0.3"/>
+  <line x1="150" y1="0" x2="150" y2="200" stroke="#000" stroke-width="0.5" opacity="0.3"/>
+  
+  <!-- Compass Rose -->
+  <g transform="translate(170, 30)">
+    <circle cx="0" cy="0" r="12" fill="#FFD700" stroke="#B8860B" stroke-width="1"/>
+    <polygon points="0,-8 3,0 0,8 -3,0" fill="#8B0000"/>
+    <text x="0" y="-15" text-anchor="middle" font-size="8" fill="#000">N</text>
+  </g>
+  
+  <!-- Islands/Dots -->
+  <circle cx="70" cy="80" r="2" fill="#228B22"/>
+  <circle cx="120" cy="90" r="1.5" fill="#32CD32"/>
+  <circle cx="180" cy="100" r="2.5" fill="#90EE90"/>
+</svg>

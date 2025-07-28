@@ -1,0 +1,217 @@
+{
+  "questions": [
+    {
+      "id": "ancient_1",
+      "category": "ancient",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "question": "Which ancient wonder of the world was located in Egypt?",
+      "options": ["The Great Pyramid of Giza", "The Hanging Gardens", "The Colossus of Rhodes", "The Lighthouse of Alexandria"],
+      "correctAnswer": "The Great Pyramid of Giza",
+      "explanation": "The Great Pyramid of Giza is the only ancient wonder still standing today and was built around 2580-2560 BCE.",
+      "points": 10
+    },
+    {
+      "id": "ancient_2",
+      "category": "ancient",
+      "type": "true-false",
+      "difficulty": 2,
+      "question": "The ancient Romans invented concrete.",
+      "correctAnswer": "true",
+      "explanation": "Romans developed a hydraulic concrete using volcanic ash that could set underwater, revolutionizing construction.",
+      "points": 20
+    },
+    {
+      "id": "ancient_3",
+      "category": "ancient",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "question": "Which Chinese dynasty built most of the Great Wall of China as we know it today?",
+      "options": ["Qin Dynasty", "Ming Dynasty", "Han Dynasty", "Tang Dynasty"],
+      "correctAnswer": "Ming Dynasty",
+      "explanation": "While the Qin Dynasty started the wall, the Ming Dynasty (1368-1644) built most of the Great Wall that tourists visit today.",
+      "points": 30
+    },
+    {
+      "id": "medieval_1",
+      "category": "medieval",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "question": "What was the primary purpose of medieval castles?",
+      "options": ["Defense and protection", "Religious ceremonies", "Trading posts", "Entertainment venues"],
+      "correctAnswer": "Defense and protection",
+      "explanation": "Medieval castles were primarily built as fortified residences for nobility and served as defensive strongholds.",
+      "points": 10
+    },
+    {
+      "id": "medieval_2",
+      "category": "medieval",
+      "type": "true-false",
+      "difficulty": 2,
+      "question": "The Black Death killed approximately one-third of Europe's population in the 14th century.",
+      "correctAnswer": "true",
+      "explanation": "The Black Death pandemic (1347-1351) killed an estimated 30-60% of Europe's population, fundamentally changing society.",
+      "points": 20
+    },
+    {
+      "id": "medieval_3",
+      "category": "medieval",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "question": "Which medieval Islamic scholar is known as the father of modern surgery?",
+      "options": ["Ibn Sina (Avicenna)", "Al-Zahrawi", "Al-Razi", "Ibn Rushd"],
+      "correctAnswer": "Al-Zahrawi",
+      "explanation": "Al-Zahrawi (936-1013) wrote 'Al-Tasrif', a comprehensive medical encyclopedia that influenced surgery for centuries.",
+      "points": 40
+    },
+    {
+      "id": "modern_1",
+      "category": "modern",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "question": "In which year did World War II end?",
+      "options": ["1944", "1945", "1946", "1947"],
+      "correctAnswer": "1945",
+      "explanation": "World War II ended in 1945 with Japan's surrender on September 2, 1945, following the atomic bombings.",
+      "points": 10
+    },
+    {
+      "id": "modern_2",
+      "category": "modern",
+      "type": "true-false",
+      "difficulty": 2,
+      "question": "The Berlin Wall fell in 1989.",
+      "correctAnswer": "true",
+      "explanation": "The Berlin Wall fell on November 9, 1989, marking a key moment in the end of the Cold War.",
+      "points": 20
+    },
+    {
+      "id": "modern_3",
+      "category": "modern",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "question": "Which country was first to grant women the right to vote?",
+      "options": ["United States", "United Kingdom", "New Zealand", "Australia"],
+      "correctAnswer": "New Zealand",
+      "explanation": "New Zealand granted women the right to vote in 1893, making it the first self-governing country to do so.",
+      "points": 30
+    },
+    {
+      "id": "geography_1",
+      "category": "geography",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "question": "Which is the longest river in the world?",
+      "options": ["Amazon River", "Nile River", "Mississippi River", "Yangtze River"],
+      "correctAnswer": "Nile River",
+      "explanation": "The Nile River in Africa is approximately 6,650 km long, making it the world's longest river.",
+      "points": 10
+    },
+    {
+      "id": "geography_2",
+      "category": "geography",
+      "type": "true-false",
+      "difficulty": 2,
+      "question": "Mount Everest is located entirely within Nepal.",
+      "correctAnswer": "false",
+      "explanation": "Mount Everest straddles the border between Nepal and Tibet (part of China), with the summit on the border.",
+      "points": 20
+    },
+    {
+      "id": "geography_3",
+      "category": "geography",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "question": "Which African country has three capital cities?",
+      "options": ["Nigeria", "South Africa", "Kenya", "Morocco"],
+      "correctAnswer": "South Africa",
+      "explanation": "South Africa has three capitals: Cape Town (legislative), Pretoria (executive), and Bloemfontein (judicial).",
+      "points": 40
+    },
+    {
+      "id": "traditions_1",
+      "category": "traditions",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "question": "Which country is famous for the Day of the Dead celebration?",
+      "options": ["Spain", "Mexico", "Brazil", "Argentina"],
+      "correctAnswer": "Mexico",
+      "explanation": "Día de los Muertos (Day of the Dead) is a Mexican tradition honoring deceased loved ones with colorful celebrations.",
+      "points": 10
+    },
+    {
+      "id": "traditions_2",
+      "category": "traditions",
+      "type": "true-false",
+      "difficulty": 2,
+      "question": "The Japanese tea ceremony is called 'Chanoyu'.",
+      "correctAnswer": "true",
+      "explanation": "Chanoyu, also known as Sadō or Chadō, is the traditional Japanese tea ceremony emphasizing harmony, respect, purity, and tranquility.",
+      "points": 20
+    },
+    {
+      "id": "traditions_3",
+      "category": "traditions",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "question": "Which Hindu festival is known as the 'Festival of Lights'?",
+      "options": ["Holi", "Diwali", "Durga Puja", "Navaratri"],
+      "correctAnswer": "Diwali",
+      "explanation": "Diwali celebrates the victory of light over darkness and is marked by lighting oil lamps and fireworks.",
+      "points": 30
+    },
+    {
+      "id": "ancient_4",
+      "category": "ancient",
+      "type": "multiple-choice",
+      "difficulty": 5,
+      "question": "Which ancient Mesopotamian law code is considered one of the earliest and most complete legal documents?",
+      "options": ["Code of Ur-Nammu", "Code of Hammurabi", "Laws of Eshnunna", "Middle Assyrian Laws"],
+      "correctAnswer": "Code of Hammurabi",
+      "explanation": "The Code of Hammurabi (c. 1750 BCE) contains 282 laws and is famous for the principle of 'eye for an eye'.",
+      "points": 50
+    },
+    {
+      "id": "medieval_4",
+      "category": "medieval",
+      "type": "true-false",
+      "difficulty": 3,
+      "question": "Medieval universities were first established in Europe during the 12th century.",
+      "correctAnswer": "true",
+      "explanation": "The University of Bologna (1088) and University of Paris (c. 1150) were among the first medieval universities.",
+      "points": 30
+    },
+    {
+      "id": "modern_4",
+      "category": "modern",
+      "type": "multiple-choice",
+      "difficulty": 5,
+      "question": "Which treaty ended World War I?",
+      "options": ["Treaty of Versailles", "Treaty of Saint-Germain", "Treaty of Trianon", "All of the above"],
+      "correctAnswer": "All of the above",
+      "explanation": "WWI ended with multiple treaties: Versailles (Germany), Saint-Germain (Austria), Trianon (Hungary), and others.",
+      "points": 50
+    },
+    {
+      "id": "geography_4",
+      "category": "geography",
+      "type": "true-false",
+      "difficulty": 3,
+      "question": "The Dead Sea is the lowest point on Earth's surface.",
+      "correctAnswer": "true",
+      "explanation": "The Dead Sea shore is approximately 430 meters below sea level, making it Earth's lowest elevation on land.",
+      "points": 30
+    },
+    {
+      "id": "traditions_4",
+      "category": "traditions",
+      "type": "multiple-choice",
+      "difficulty": 4,
+      "question": "What is the traditional Maori greeting called?",
+      "options": ["Hongi", "Haka", "Powhiri", "Whakatau"],
+      "correctAnswer": "Hongi",
+      "explanation": "The hongi is a traditional Maori greeting where people press noses and foreheads together, sharing the breath of life.",
+      "points": 40
+    }
+  ]
+}

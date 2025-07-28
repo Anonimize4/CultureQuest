@@ -1,0 +1,40 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky Background -->
+  <rect x="0" y="0" width="200" height="140" fill="#87CEEB" opacity="0.3"/>
+  
+  <!-- Buildings -->
+  <rect x="20" y="100" width="30" height="80" fill="#696969" stroke="#2F4F4F" stroke-width="1"/>
+  <rect x="60" y="80" width="25" height="100" fill="#778899" stroke="#2F4F4F" stroke-width="1"/>
+  <rect x="95" y="60" width="35" height="120" fill="#696969" stroke="#2F4F4F" stroke-width="1"/>
+  <rect x="140" y="90" width="28" height="90" fill="#778899" stroke="#2F4F4F" stroke-width="1"/>
+  <rect x="175" y="110" width="20" height="70" fill="#696969" stroke="#2F4F4F" stroke-width="1"/>
+  
+  <!-- Building Windows -->
+  <rect x="25" y="110" width="4" height="6" fill="#FFD700"/>
+  <rect x="35" y="110" width="4" height="6" fill="#FFD700"/>
+  <rect x="25" y="130" width="4" height="6" fill="#FFD700"/>
+  <rect x="35" y="130" width="4" height="6" fill="#FFD700"/>
+  
+  <rect x="65" y="90" width="4" height="6" fill="#FFD700"/>
+  <rect x="75" y="90" width="4" height="6" fill="#FFD700"/>
+  <rect x="65" y="110" width="4" height="6" fill="#FFD700"/>
+  <rect x="75" y="110" width="4" height="6" fill="#FFD700"/>
+  
+  <rect x="100" y="70" width="5" height="8" fill="#FFD700"/>
+  <rect x="115" y="70" width="5" height="8" fill="#FFD700"/>
+  <rect x="100" y="90" width="5" height="8" fill="#FFD700"/>
+  <rect x="115" y="90" width="5" height="8" fill="#FFD700"/>
+  <rect x="100" y="110" width="5" height="8" fill="#FFD700"/>
+  <rect x="115" y="110" width="5" height="8" fill="#FFD700"/>
+  
+  <!-- Antenna/Spire -->
+  <line x1="112.5" y1="60" x2="112.5" y2="30" stroke="#FF0000" stroke-width="2"/>
+  <circle cx="112.5" cy="30" r="3" fill="#FF0000"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="180" width="200" height="20" fill="#2F4F2F"/>
+  
+  <!-- Street -->
+  <rect x="0" y="175" width="200" height="5" fill="#36454F"/>
+  <line x1="0" y1="177.5" x2="200" y2="177.5" stroke="#FFFF00" stroke-width="0.5" stroke-dasharray="5,5"/>
+</svg>
